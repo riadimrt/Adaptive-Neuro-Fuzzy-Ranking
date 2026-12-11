@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using the metadata below."
+type: software
+title: "Adaptive Neuro-Fuzzy Ranking Under Temporal Drift: code, data, and results"
+abstract: >-
+  Code, data, and result files for a controlled comparison of model updating
+  and genetic optimization in adaptive neuro-fuzzy multi-criteria ranking
+  under temporal drift. The package contains a synthetic benchmark with four
+  drift scenarios, a World Development Indicators panel of 140 countries
+  (2000 to 2022), an ablation of update policy and fitness variant, and the
+  scripts that produce every table and figure of the article.
+authors:
+  - family-names: "Dinata"
+    given-names: "Riadi Marta"
+    affiliation: "Institut Sains dan Teknologi Nasional (ISTN), Jakarta, Indonesia"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # [ISI: ORCID bila ada]
+  # [ISI: tambahkan penulis 3 dan 4 dengan format yang sama]
+repository-code: "https://github.com/riadimrt/adaptive-anfis-temporal-drift"
+version: "2.0.0"
+date-released: "2026-12-11"
+license: "MIT"   # [ISI: samakan dengan LICENSE yang dipilih]
+keywords:
+  - adaptive neuro-fuzzy inference system
+  - genetic algorithm
+  - multi-criteria ranking
+  - rolling-origin evaluation
+  - temporal drift
+  - World Development Indicators
+# preferred-citation:   # [ISI: aktifkan setelah artikel terbit]
+#   type: article
+#   title: "Adaptive Neuro-Fuzzy Ranking Under Temporal Drift: A Controlled Comparison of Model Updating and Genetic Optimization with Cross-Country Evidence"
+#   journal: "[ISI]"
+#   year: 2027
+#   doi: "[ISI]"
